@@ -1,0 +1,5 @@
+<svg viewBox="0 0 204 64" width="204" height="64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="iPadOS · iPad">
+  <rect x="0.5" y="0.5" width="203" height="63" fill="#171D32" stroke="#38415E" rx="15"/>
+  <g transform="translate(12 10) scale(.83)" fill="none" color="#B4C7FF" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="9" width="48" height="34" rx="6"/><path d="M22 39h12"/><path d="M15 28l16-14m-9 17l9-8" opacity=".4"/></g>
+  <text x="69" y="39" fill="#F6F7FF" font-family="system-ui,sans-serif" font-weight="620" font-size="22">iPadOS</text>
+</svg>
