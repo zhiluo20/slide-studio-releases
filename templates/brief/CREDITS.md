@@ -1,5 +1,9 @@
 # 纯色简报 · Business brief
 
+| 中文 · Chinese | English |
+| :--- | :--- |
+| ![季度简报](cover-zh.png) | ![Quarterly brief](cover-en.png) |
+
 **Slide Studio · 1.0.0**　[中文文稿](brief-zh.sld)《季度简报》与[英文文稿](brief-en.sld) *Quarterly brief* 使用同一套原生版式。两张 PNG 分别由对应文稿的第 1 页渲染。文稿保留示例文字、工作表、形状和换稿提示，没有加入外部图片或代码。
 
 **Slide Studio · 1.0.0** — Both language editions use the original Slide Studio layout. Each PNG is a rendering of slide 1 in that edition. The presentations retain the sample copy, worksheets, shapes and editing notes. No external images or code have been added.

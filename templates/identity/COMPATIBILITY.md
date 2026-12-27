@@ -1,5 +1,13 @@
 # 光影提案 · Brand concept · 1.0.0
 
+```mermaid
+flowchart LR
+    deck["余晖 · 12 页"]
+    deck --> item0["54 个文本框"] --> saved["保存后重开"]
+    deck --> item1["20 个形状"] --> saved["保存后重开"]
+    deck --> item2["1 张工作表"] --> saved["保存后重开"]
+```
+
 **验证环境：** Slide Studio for Mac 0.2.0（构建 13）的原生 Debug 核心模块，macOS 27.2.1，Apple Silicon。中文、英文各 12 页，16:9。请用 Slide Studio 打开受保护的 `.sld` 副本。
 
 每版在副本中修改了 54 个文本框、20 个形状和第 7 页环图的标题与工作表数值。第 1、12 页的动态 Mesh 背景、第 8、9 页的 Mesh 填充和第 1、2、4、12 页的 7 层 RimLight 均可独立调整。保存后重开，修改与两条灵感署名均保留。

@@ -2,6 +2,11 @@
 
 [English](#english)
 
+| 纯色简报 · Business brief | 光影提案 · Brand concept |
+| :--- | :--- |
+| ![季度简报：蓝色封面与黄色箭头](brief/cover-zh.png) | ![余晖：发光轨道和日落](identity/cover-zh.png) |
+| [查看逐页出处和字体](brief/CREDITS.md) | [查看渐变、轮廓光和字体来源](identity/CREDITS.md) |
+
 本目录不授予通用许可。应用、SDK、模板设计和第三方素材各有自己的使用条件。
 
 使用某套模板前，请查看该套目录中的 `CREDITS.md`。按文件、页码和用途核对作者、作品名、原始出处、版本、修改说明、适用条款和须保留的声明。除版式、示例文字与数据外，还要检查照片、字体、纹理、插图、三维场景、代码与动效。

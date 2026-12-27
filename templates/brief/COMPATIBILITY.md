@@ -1,5 +1,13 @@
 # 纯色简报 · Business brief · 1.0.0
 
+```mermaid
+flowchart LR
+    deck["季度简报 · 12 页"]
+    deck --> item0["50 个文本框"] --> saved["保存后重开"]
+    deck --> item1["4 个箭头"] --> saved["保存后重开"]
+    deck --> item2["3 张工作表"] --> saved["保存后重开"]
+```
+
 **验证环境：** Slide Studio for Mac 0.2.0（构建 13）的原生 Debug 核心模块，macOS 27.2.1，Apple Silicon。中文、英文各 12 页，16:9。请用 Slide Studio 打开受保护的 `.sld` 副本。
 
 每版在副本中修改了 50 个文本框、4 个箭头，以及第 5、6、9 页折线图、表格和条形图的标题与工作表数值。保存后重开，修改全部保留。替换数据时，请同步更新标题和结论。

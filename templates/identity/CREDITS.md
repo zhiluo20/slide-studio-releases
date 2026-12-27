@@ -1,5 +1,9 @@
 # 光影提案 · Brand concept
 
+| 中文 · Chinese | English |
+| :--- | :--- |
+| ![余晖](cover-zh.png) | ![Afterglow](cover-en.png) |
+
 **Slide Studio · 1.0.0**　[中文文稿](identity-zh.sld)《余晖》与[英文文稿](identity-en.sld) *Afterglow* 保留了原生文字、形状、工作表和光效参数。两张封面分别由对应文稿的第 1 页渲染。活动、场馆、日程及投票均用于演示。
 
 **Slide Studio · 1.0.0** — Both editions retain the original text, shapes, worksheet and editable lighting parameters. Each cover renders slide 1 of its own edition. The event, venue, schedule and vote are examples.
