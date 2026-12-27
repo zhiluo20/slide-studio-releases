@@ -2,10 +2,10 @@
 
 [English](#english)
 
-| 纯色简报 · Business brief | 光影提案 · Brand concept |
+| 纯色简报 · Business Brief | 光影提案 · Brand Concept |
 | :--- | :--- |
-| ![季度简报：蓝色封面与黄色箭头](brief/cover-zh.png) | ![余晖：发光轨道和日落](identity/cover-zh.png) |
-| [查看逐页出处和字体](brief/CREDITS.md) | [查看渐变、轮廓光和字体来源](identity/CREDITS.md) |
+| ![纯色简报：蓝色封面与黄色箭头](Business%20Brief/Business%20Brief-zh.png) | ![光影提案：发光轨道和日落](Brand%20Concept/Brand%20Concept-zh.png) |
+| [查看逐页出处和字体](Business%20Brief/CREDITS.md) | [查看渐变、轮廓光和字体来源](Brand%20Concept/CREDITS.md) |
 
 本目录不授予通用许可。应用、SDK、模板设计和第三方素材各有自己的使用条件。
 
@@ -15,9 +15,13 @@
 
 ## English
 
+| Business Brief | Brand Concept |
+| :--- | :--- |
+| ![Business Brief in cobalt and yellow](Business%20Brief/Business%20Brief-en.png) | ![Brand Concept with a glowing orbit over a sunset](Brand%20Concept/Brand%20Concept-en.png) |
+| [Slide and font credits](Business%20Brief/CREDITS.md) | [Gradient, rim light and font credits](Brand%20Concept/CREDITS.md) |
+
 This directory grants no blanket license. The app, SDK, template designs and third-party materials have separate terms.
 
 Before using a template, read the `CREDITS.md` in its folder. For each file, slide and use, check the creator, work, original source, version, modifications, applicable terms and required notices. Check photos, fonts, textures, illustrations, 3D scenes, code and motion effects as well as layouts, sample text and data.
 
 Check permission separately for displaying the cover, sharing an editable presentation and extracting or redistributing an asset. **Credit is not permission.** If your use is not covered, ask the relevant rights holder first. Update the credits when replacing material and keep any notices required for works you retain.
-

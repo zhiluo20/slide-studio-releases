@@ -1,10 +1,11 @@
-# 光影提案 · Brand concept
+# 光影提案 · Brand Concept
 
 | 中文 · Chinese | English |
 | :--- | :--- |
-| ![余晖](cover-zh.png) | ![Afterglow](cover-en.png) |
+| ![光影提案：中文封面](Brand%20Concept-zh.png) | ![Brand Concept English cover](Brand%20Concept-en.png) |
+| [光影提案](Brand%20Concept-zh.sld) | [Brand Concept](Brand%20Concept-en.sld) |
 
-**Slide Studio · 1.0.0**　[中文文稿](identity-zh.sld)《余晖》与[英文文稿](identity-en.sld) *Afterglow* 保留了原生文字、形状、工作表和光效参数。两张封面分别由对应文稿的第 1 页渲染。活动、场馆、日程及投票均用于演示。
+**Slide Studio · 1.0.0**　中文示例《余晖》与英文示例 *Afterglow* 保留了原生文字、形状、工作表和光效参数。两张封面分别由对应文稿的第 1 页渲染。活动、场馆、日程及投票均用于演示。
 
 **Slide Studio · 1.0.0** — Both editions retain the original text, shapes, worksheet and editable lighting parameters. Each cover renders slide 1 of its own edition. The event, venue, schedule and vote are examples.
 
@@ -20,7 +21,7 @@ The editor derives both credits from the effects stored in the document. The sou
 ## 逐页出处 · Slide credits
 
 版式、图形组合、示例文案和数据均来自 Slide Studio 的“光影提案”模板。下表列出每页的用途及上述效果的位置。
-The layouts, shape arrangements, copy and sample data come from Slide Studio’s *Brand concept* template. The table identifies the effects on each slide.
+The layouts, shape arrangements, copy and sample data come from Slide Studio’s *Brand Concept* template. The table identifies the effects on each slide.
 
 | 页 / Slide | 中文 | English |
 | --- | --- | --- |

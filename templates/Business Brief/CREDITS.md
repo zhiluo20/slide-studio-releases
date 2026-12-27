@@ -1,17 +1,18 @@
-# 纯色简报 · Business brief
+# 纯色简报 · Business Brief
 
 | 中文 · Chinese | English |
 | :--- | :--- |
-| ![季度简报](cover-zh.png) | ![Quarterly brief](cover-en.png) |
+| ![纯色简报：中文封面](Business%20Brief-zh.png) | ![Business Brief English cover](Business%20Brief-en.png) |
+| [纯色简报](Business%20Brief-zh.sld) | [Business Brief](Business%20Brief-en.sld) |
 
-**Slide Studio · 1.0.0**　[中文文稿](brief-zh.sld)《季度简报》与[英文文稿](brief-en.sld) *Quarterly brief* 使用同一套原生版式。两张 PNG 分别由对应文稿的第 1 页渲染。文稿保留示例文字、工作表、形状和换稿提示，没有加入外部图片或代码。
+**Slide Studio · 1.0.0**　中文示例《季度简报》与英文示例 *Quarterly Brief* 使用同一套原生版式。两张 PNG 分别由对应文稿的第 1 页渲染。文稿保留示例文字、工作表、形状和换稿提示，没有加入外部图片或代码。
 
 **Slide Studio · 1.0.0** — Both language editions use the original Slide Studio layout. Each PNG is a rendering of slide 1 in that edition. The presentations retain the sample copy, worksheets, shapes and editing notes. No external images or code have been added.
 
 ## 逐页出处 · Slide credits
 
 以下内容均来自 Slide Studio 的“纯色简报”模板。数字和引语是为演示版式编写的示例，并非客户记录或调查结果。
-All entries below come from the Slide Studio *Business brief* template. The figures and quotation are fictional examples, not customer records or survey findings.
+All entries below come from the Slide Studio *Business Brief* template. The figures and quotation are fictional examples, not customer records or survey findings.
 
 | 页 / Slide | 中文 | English |
 | --- | --- | --- |

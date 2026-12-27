@@ -1,71 +1,75 @@
 {
-  "generation" : 1,
-  "repository" : "zhiluo20/slide-studio-releases",
-  "schemaVersion" : 1,
-  "templates" : [
+  "generation": 2,
+  "repository": "zhiluo20/slide-studio-releases",
+  "schemaVersion": 1,
+  "templates": [
     {
-      "id" : "brief-zh",
-      "language" : "zh",
-      "preview" : {
-        "bytes" : 79003,
-        "path" : "templates/brief/cover-zh.png",
-        "sha256" : "cb25b3ce453f4844e92fd92b8d0f36b68f52a5676a2c8948e398400724c42837"
+      "id": "brief-zh",
+      "language": "zh",
+      "preview": {
+        "bytes": 79003,
+        "path": "templates/Business Brief/Business Brief-zh.png",
+        "sha256": "cb25b3ce453f4844e92fd92b8d0f36b68f52a5676a2c8948e398400724c42837"
       },
-      "template" : {
-        "bytes" : 15461,
-        "path" : "templates/brief/brief-zh.sld",
-        "sha256" : "0c8497cf79659055f7819daa311b3cf0fa87368ac4509b5823b0684cff3b0168"
+      "template": {
+        "bytes": 15461,
+        "path": "templates/Business Brief/Business Brief-zh.sld",
+        "sha256": "0c8497cf79659055f7819daa311b3cf0fa87368ac4509b5823b0684cff3b0168"
       },
-      "title" : "纯色简报",
-      "version" : "1.0.0"
+      "title": "纯色简报",
+      "version": "1.0.0",
+      "englishName": "Business Brief"
     },
     {
-      "id" : "brief-en",
-      "language" : "en",
-      "preview" : {
-        "bytes" : 81096,
-        "path" : "templates/brief/cover-en.png",
-        "sha256" : "f77cfb0997e8db6dd43946a0ac13e8a1d79fe6ce9c575270fa0f79ae5085c7ed"
+      "id": "brief-en",
+      "language": "en",
+      "preview": {
+        "bytes": 81096,
+        "path": "templates/Business Brief/Business Brief-en.png",
+        "sha256": "f77cfb0997e8db6dd43946a0ac13e8a1d79fe6ce9c575270fa0f79ae5085c7ed"
       },
-      "template" : {
-        "bytes" : 14639,
-        "path" : "templates/brief/brief-en.sld",
-        "sha256" : "a0f1eee94361a976170331a89fcfefdc0a83650cc430d89424f15c4ebfe2056b"
+      "template": {
+        "bytes": 14639,
+        "path": "templates/Business Brief/Business Brief-en.sld",
+        "sha256": "a0f1eee94361a976170331a89fcfefdc0a83650cc430d89424f15c4ebfe2056b"
       },
-      "title" : "Business brief",
-      "version" : "1.0.0"
+      "title": "Business Brief",
+      "version": "1.0.0",
+      "englishName": "Business Brief"
     },
     {
-      "id" : "identity-zh",
-      "language" : "zh",
-      "preview" : {
-        "bytes" : 3328976,
-        "path" : "templates/identity/cover-zh.png",
-        "sha256" : "33335e268829f36270f14963687967b83a24ca5151c2c47ae9aeff71a4e7a790"
+      "id": "identity-zh",
+      "language": "zh",
+      "preview": {
+        "bytes": 3328976,
+        "path": "templates/Brand Concept/Brand Concept-zh.png",
+        "sha256": "33335e268829f36270f14963687967b83a24ca5151c2c47ae9aeff71a4e7a790"
       },
-      "template" : {
-        "bytes" : 19257,
-        "path" : "templates/identity/identity-zh.sld",
-        "sha256" : "c071b47d4f630ddf7e24ecc3b9579ba072e45a6ddccc55b9a4f254ec7ee312a4"
+      "template": {
+        "bytes": 19257,
+        "path": "templates/Brand Concept/Brand Concept-zh.sld",
+        "sha256": "c071b47d4f630ddf7e24ecc3b9579ba072e45a6ddccc55b9a4f254ec7ee312a4"
       },
-      "title" : "光影提案",
-      "version" : "1.0.0"
+      "title": "光影提案",
+      "version": "1.0.0",
+      "englishName": "Brand Concept"
     },
     {
-      "id" : "identity-en",
-      "language" : "en",
-      "preview" : {
-        "bytes" : 3330203,
-        "path" : "templates/identity/cover-en.png",
-        "sha256" : "0bede2843f1902dc21af5cdca4c4c41cc26c75ad236adde0a9411b2159669707"
+      "id": "identity-en",
+      "language": "en",
+      "preview": {
+        "bytes": 3330203,
+        "path": "templates/Brand Concept/Brand Concept-en.png",
+        "sha256": "0bede2843f1902dc21af5cdca4c4c41cc26c75ad236adde0a9411b2159669707"
       },
-      "template" : {
-        "bytes" : 19110,
-        "path" : "templates/identity/identity-en.sld",
-        "sha256" : "8ec1c477e3c6c8b8d8028f568014d09c6b4a41e6d745bfc5e0842e564c89214f"
+      "template": {
+        "bytes": 19110,
+        "path": "templates/Brand Concept/Brand Concept-en.sld",
+        "sha256": "8ec1c477e3c6c8b8d8028f568014d09c6b4a41e6d745bfc5e0842e564c89214f"
       },
-      "title" : "Brand concept",
-      "version" : "1.0.0"
+      "title": "Brand Concept",
+      "version": "1.0.0",
+      "englishName": "Brand Concept"
     }
   ]
 }

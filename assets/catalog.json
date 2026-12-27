@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 1,
+  "generation": 2,
   "repository": "zhiluo20/slide-studio-releases",
   "assetSchemaVersion": "0.2",
   "sources": [
@@ -24,15 +24,17 @@
       "assetId": "BAE53A19-E0E7-5DF9-8931-B71E70F604A3",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/aurora.sldasset",
+        "path": "assets/Slide Studio/Drifting Aurora.sldasset",
         "bytes": 1840,
         "sha256": "1d704b8163fa939f86e6a7e878ca19ae1f46a5b991a4d1f88fd3a7aaeba64a1c"
       },
       "preview": {
-        "path": "assets/studio/aurora.webp",
+        "path": "assets/Slide Studio/Drifting Aurora.webp",
         "bytes": 511008,
         "sha256": "f27a0d902d401fd5d645b256442e859a6165b65a0e16be949b2d04b217e4eee7"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Drifting Aurora"
     },
     {
       "id": "bloom-canopy",
@@ -47,15 +49,17 @@
       "assetId": "B9AC719E-F1CE-5A89-9283-0B99E9FD6F4F",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/bloom-canopy.sldasset",
+        "path": "assets/Slide Studio/Dappled Canopy.sldasset",
         "bytes": 1645,
         "sha256": "438f3677d3cd08cd45c7af833ae40be5e6d57434b2b6453a1d5fa41873365334"
       },
       "preview": {
-        "path": "assets/studio/bloom-canopy.webp",
+        "path": "assets/Slide Studio/Dappled Canopy.webp",
         "bytes": 454076,
         "sha256": "f50974a22be1196a4b897effbb37ffec50dc0bc9d7795e31bbac8e5de2da87ca"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Dappled Canopy"
     },
     {
       "id": "blueprint-scan",
@@ -70,15 +74,17 @@
       "assetId": "1E6C7009-C7C7-5372-98C8-9CEC9B1A46A9",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/blueprint-scan.sldasset",
+        "path": "assets/Slide Studio/Blueprint Scan.sldasset",
         "bytes": 1602,
         "sha256": "8c9a348806643fe81e865961bee6c7ea5ff5f1d0a8dc3db4b410787761bb1061"
       },
       "preview": {
-        "path": "assets/studio/blueprint-scan.webp",
+        "path": "assets/Slide Studio/Blueprint Scan.webp",
         "bytes": 229530,
         "sha256": "a8b4aa3a499e49e986c6bcb983bb230fa49997c09a52f5dab4d130de5de8d7a5"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Blueprint Scan"
     },
     {
       "id": "ceramic-folds",
@@ -93,15 +99,17 @@
       "assetId": "873B2F12-A58B-52C4-B32E-480D6720A0F5",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/ceramic-folds.sldasset",
+        "path": "assets/Slide Studio/Porcelain Folds.sldasset",
         "bytes": 1595,
         "sha256": "aa36ae34226994f6c7dfde6d1e9c281dc91e20f3c6d5ee78deebcfb89793c7bd"
       },
       "preview": {
-        "path": "assets/studio/ceramic-folds.webp",
+        "path": "assets/Slide Studio/Porcelain Folds.webp",
         "bytes": 281608,
         "sha256": "c63a885c690967e7f10da0b8e82c7f03110ab0b31d7536a7745dae384dba05e3"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Porcelain Folds"
     },
     {
       "id": "comet-trail",
@@ -116,15 +124,17 @@
       "assetId": "78EC024D-1435-5ADF-98B5-68007E242638",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/comet-trail.sldasset",
+        "path": "assets/Slide Studio/Comet Trails.sldasset",
         "bytes": 3238,
         "sha256": "d79116f2f5425848a4179152bac9acd6950c4cd35095523f1e28682547b88a2d"
       },
       "preview": {
-        "path": "assets/studio/comet-trail.webp",
+        "path": "assets/Slide Studio/Comet Trails.webp",
         "bytes": 474404,
         "sha256": "1adfb8bb51750d7918fff67cde8d1b9e0e5316fb902398d9f249191bee48ec36"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Comet Trails"
     },
     {
       "id": "dune-lines",
@@ -139,15 +149,17 @@
       "assetId": "F0416423-4D16-5BE4-9A74-FD1F44A67688",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/dune-lines.sldasset",
+        "path": "assets/Slide Studio/Dune Lines.sldasset",
         "bytes": 2365,
         "sha256": "d6869be0f2f2d3b0d1f3ff9d5c78eeaae93f2970f4d7afc15e8167a8471ea887"
       },
       "preview": {
-        "path": "assets/studio/dune-lines.webp",
+        "path": "assets/Slide Studio/Dune Lines.webp",
         "bytes": 563108,
         "sha256": "a707547281866fc081d1ea458c47008013f0af8a04fc7671176454687b8adc05"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Dune Lines"
     },
     {
       "id": "elastic-track",
@@ -162,15 +174,17 @@
       "assetId": "CA3C1E04-5DCD-5217-AE85-54DA53FFEF84",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/elastic-track.sldasset",
+        "path": "assets/Slide Studio/Elastic Letter Spacing.sldasset",
         "bytes": 1873,
         "sha256": "9d81bb7e97321f7634cb9ba68ee238df954e54d7893e6f502e80711b1f9c4247"
       },
       "preview": {
-        "path": "assets/studio/elastic-track.webp",
+        "path": "assets/Slide Studio/Elastic Letter Spacing.webp",
         "bytes": 50712,
         "sha256": "13f0d818fb9b7470cb080f5a6d3e1e1d03d103a994677b0bf54f5cc608f5beed"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Elastic Letter Spacing"
     },
     {
       "id": "ember-rise",
@@ -185,15 +199,17 @@
       "assetId": "E4086B7F-C596-5438-83FE-E4846C45B55E",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/ember-rise.sldasset",
+        "path": "assets/Slide Studio/Rising Embers.sldasset",
         "bytes": 4137,
         "sha256": "c7f143bde09cd639ea6d0094f8295a93cb3b23510ceee87a16055abe1304f96e"
       },
       "preview": {
-        "path": "assets/studio/ember-rise.webp",
+        "path": "assets/Slide Studio/Rising Embers.webp",
         "bytes": 108514,
         "sha256": "0e17d142b84d381f29ebb4b00bf9058a6788a1e88649eab0c6d035df0f5e2f11"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Rising Embers"
     },
     {
       "id": "glacial-drift",
@@ -208,15 +224,17 @@
       "assetId": "750A8656-5CAF-59C7-82A0-8F6CAE559548",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/glacial-drift.sldasset",
+        "path": "assets/Slide Studio/Glacial Drift.sldasset",
         "bytes": 1717,
         "sha256": "79f0bccd02f1120bfa05d380bb438f9fd3d91bba55cb51e0296114998ae9d093"
       },
       "preview": {
-        "path": "assets/studio/glacial-drift.webp",
+        "path": "assets/Slide Studio/Glacial Drift.webp",
         "bytes": 630622,
         "sha256": "9738a637b42d90262238de8d1e065fe8d3a2de8db145c995f1a34c9a45978c73"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Glacial Drift"
     },
     {
       "id": "hinged-headline",
@@ -231,15 +249,17 @@
       "assetId": "CBCAF66F-B02B-52D6-9F56-B32D2FDABF2C",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/hinged-headline.sldasset",
+        "path": "assets/Slide Studio/Hinged Headline.sldasset",
         "bytes": 1713,
         "sha256": "1cbc15707a80d5e8d4cd8c99d6a63c9dd52e1d746e27f3073d4aab880c72ca60"
       },
       "preview": {
-        "path": "assets/studio/hinged-headline.webp",
+        "path": "assets/Slide Studio/Hinged Headline.webp",
         "bytes": 223610,
         "sha256": "e2165c08ea52d6b3b04597a21c14876e58988bc222d5d076c576052aa27bd0ce"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Hinged Headline"
     },
     {
       "id": "ink-cut",
@@ -254,15 +274,17 @@
       "assetId": "92A22C14-5096-53F0-A9E2-6B0D8089CEE3",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/ink-cut.sldasset",
+        "path": "assets/Slide Studio/Ink Reveal.sldasset",
         "bytes": 1714,
         "sha256": "e6f9a45336067bd5840ba411138d0396394187bcc6d47f531654396cec73d0a8"
       },
       "preview": {
-        "path": "assets/studio/ink-cut.webp",
+        "path": "assets/Slide Studio/Ink Reveal.webp",
         "bytes": 45788,
         "sha256": "836ec1fb6abb34290ede0c0e0fa61bab6f9510170c39026a74ee7cd84e07f59d"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Ink Reveal"
     },
     {
       "id": "ink-pool",
@@ -277,15 +299,17 @@
       "assetId": "39492CFB-B421-5992-9808-CA47218D4806",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/ink-pool.sldasset",
+        "path": "assets/Slide Studio/Ink Pool.sldasset",
         "bytes": 1543,
         "sha256": "f2fbf0827651e9bb09d6b8ea1c4daebbe99c905c94e6d9bada260e309e2a5395"
       },
       "preview": {
-        "path": "assets/studio/ink-pool.webp",
+        "path": "assets/Slide Studio/Ink Pool.webp",
         "bytes": 521062,
         "sha256": "c326bcd1a345e8f363cd68928fa09bcea8069c487622d99852ff65c4f86a88d7"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Ink Pool"
     },
     {
       "id": "ledger-counter",
@@ -300,15 +324,17 @@
       "assetId": "A692EFE3-9146-5258-AF53-5E49CB5540A9",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/ledger-counter.sldasset",
+        "path": "assets/Slide Studio/Rolling Counter.sldasset",
         "bytes": 1937,
         "sha256": "19e605a6c0674654f7d17be1c8e94076f2d9b43948e41d00b1ac934e999d840c"
       },
       "preview": {
-        "path": "assets/studio/ledger-counter.webp",
+        "path": "assets/Slide Studio/Rolling Counter.webp",
         "bytes": 43434,
         "sha256": "b0bfe741f170b17a33f094847dedc1dcef4fd304241a43008c788f795c215ee4"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Rolling Counter"
     },
     {
       "id": "margin-note",
@@ -323,15 +349,17 @@
       "assetId": "D7C12CBE-3E70-5FF8-9C40-B2EA65370B41",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/margin-note.sldasset",
+        "path": "assets/Slide Studio/Margin Note.sldasset",
         "bytes": 2232,
         "sha256": "49da53c37ed48955aeaada2a510c2d7506c01b58a6169d7b1f2e8979191a9ec4"
       },
       "preview": {
-        "path": "assets/studio/margin-note.webp",
+        "path": "assets/Slide Studio/Margin Note.webp",
         "bytes": 22664,
         "sha256": "f41b7fd2565c6e7cc1dd01779c0faaa1c18feb0096b1713170f728b758f16660"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Margin Note"
     },
     {
       "id": "night-moire",
@@ -346,15 +374,17 @@
       "assetId": "AA5A6FEA-67BA-550E-9B1D-AD59AB90AD1F",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/night-moire.sldasset",
+        "path": "assets/Slide Studio/Midnight Moiré.sldasset",
         "bytes": 1520,
         "sha256": "f9b9ebf7bfaf8b0fcfa53e7f50ab6f1d2865e51b04d8dcc98dc0f540d71f3961"
       },
       "preview": {
-        "path": "assets/studio/night-moire.webp",
+        "path": "assets/Slide Studio/Midnight Moiré.webp",
         "bytes": 669562,
         "sha256": "0e5fff1f4ade4b77aa8b1b79bb0bd822a6690354ed313993cbeca4b6d40d472a"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Midnight Moiré"
     },
     {
       "id": "paper-confetti",
@@ -369,15 +399,17 @@
       "assetId": "5C73C623-2D09-54D1-9D12-9DC228CA418F",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/paper-confetti.sldasset",
+        "path": "assets/Slide Studio/Paper Confetti.sldasset",
         "bytes": 5043,
         "sha256": "74c60a5dacaac1d8f07d09e7825a9ca82268692398e1baccd52d4e1dd68cf8c9"
       },
       "preview": {
-        "path": "assets/studio/paper-confetti.webp",
+        "path": "assets/Slide Studio/Paper Confetti.webp",
         "bytes": 185838,
         "sha256": "3d9782b842665b5b50aa9343dd593fd8187d80e5cb6a93c215530be6ebccf377"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Paper Confetti"
     },
     {
       "id": "particles",
@@ -392,15 +424,17 @@
       "assetId": "4330D8C6-A8D8-5886-9E75-697DB32C32C8",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/particles.sldasset",
+        "path": "assets/Slide Studio/Particle Halo.sldasset",
         "bytes": 2039,
         "sha256": "f0b9b0bfcd656371f8983aac36cdb6f722290485c8fa2cc83c9688f499b3a9f4"
       },
       "preview": {
-        "path": "assets/studio/particles.webp",
+        "path": "assets/Slide Studio/Particle Halo.webp",
         "bytes": 487750,
         "sha256": "fa477cd8721fccc39bd47583bce5ac2488f89728747104718caf64fdf9849838"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Particle Halo"
     },
     {
       "id": "pearl-buoy",
@@ -415,15 +449,17 @@
       "assetId": "A725DB75-9EC8-53DE-B88E-70DEEA0B04E7",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/pearl-buoy.sldasset",
+        "path": "assets/Slide Studio/Rising Bubbles.sldasset",
         "bytes": 3249,
         "sha256": "7c3c5990a5482464051ee81948dd937cdef8ae11974ad4af24475cb68a6bd716"
       },
       "preview": {
-        "path": "assets/studio/pearl-buoy.webp",
+        "path": "assets/Slide Studio/Rising Bubbles.webp",
         "bytes": 324254,
         "sha256": "5ec60dd682ab03d5fe8f48309fd1bac8e6636a24432daada7c32b9a30579665f"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Rising Bubbles"
     },
     {
       "id": "pollen-cloud",
@@ -438,15 +474,17 @@
       "assetId": "C9DFDECE-F96E-5AB3-B73A-D1149851BCB1",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/pollen-cloud.sldasset",
+        "path": "assets/Slide Studio/Pollen Drift.sldasset",
         "bytes": 4503,
         "sha256": "d23cfd43aa830bd2fb36905956aa5c80aa97f95108e12253a673e23e50d3c484"
       },
       "preview": {
-        "path": "assets/studio/pollen-cloud.webp",
+        "path": "assets/Slide Studio/Pollen Drift.webp",
         "bytes": 325634,
         "sha256": "d09bb28a47637b16016ae01bb8fbc389470d73fbee9aa24f40b799087de7e492"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Pollen Drift"
     },
     {
       "id": "prism-reveal",
@@ -461,15 +499,17 @@
       "assetId": "21F6B77A-44C8-5C26-ACAA-B865D3FA7CD8",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/prism-reveal.sldasset",
+        "path": "assets/Slide Studio/Prism Reveal.sldasset",
         "bytes": 1871,
         "sha256": "3a8b72273c145db754071b58c34cc5020fd1f337cb8b535b1e1d676a1640f37a"
       },
       "preview": {
-        "path": "assets/studio/prism-reveal.webp",
+        "path": "assets/Slide Studio/Prism Reveal.webp",
         "bytes": 90904,
         "sha256": "d4a3b1c2db8f7ac24b65707ce3122abfc0c371a3ff11e24016dc68a90c902061"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Prism Reveal"
     },
     {
       "id": "rain-threads",
@@ -484,15 +524,17 @@
       "assetId": "44C1738A-DD3A-5E6C-AF49-CAFB5129FD8A",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/rain-threads.sldasset",
+        "path": "assets/Slide Studio/Rain and Ripples.sldasset",
         "bytes": 4460,
         "sha256": "9ec6b7eef13bca22ed749ec35d2f8dfe7f6b4e49a4704b06d3409f253e8dad45"
       },
       "preview": {
-        "path": "assets/studio/rain-threads.webp",
+        "path": "assets/Slide Studio/Rain and Ripples.webp",
         "bytes": 432036,
         "sha256": "db32b0a2b15d1882318b61033c1134dac6073366f7c523ea93286d905a4f0988"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Rain and Ripples"
     },
     {
       "id": "signal-matrix",
@@ -507,15 +549,17 @@
       "assetId": "66DD3F26-0E45-501C-994D-18E95C2BB9D5",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/signal-matrix.sldasset",
+        "path": "assets/Slide Studio/Signal Matrix.sldasset",
         "bytes": 4476,
         "sha256": "bbdc7ec6b8fed70ca339add114883bd9e24643e166d47efd38fcbf17b1d2f2e9"
       },
       "preview": {
-        "path": "assets/studio/signal-matrix.webp",
+        "path": "assets/Slide Studio/Signal Matrix.webp",
         "bytes": 510510,
         "sha256": "161f7ef52f489d6f2ad05e2cb02af644aff43216429f9cd164c6302528959501"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Signal Matrix"
     },
     {
       "id": "snow-drift",
@@ -530,15 +574,17 @@
       "assetId": "87F53FCE-BFD2-5362-A179-D421E85EE354",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/snow-drift.sldasset",
+        "path": "assets/Slide Studio/Drifting Snow.sldasset",
         "bytes": 4734,
         "sha256": "899920ac2978917cc2745b01189195685bb477b8ad6c096ac26110100f4706bc"
       },
       "preview": {
-        "path": "assets/studio/snow-drift.webp",
+        "path": "assets/Slide Studio/Drifting Snow.webp",
         "bytes": 133470,
         "sha256": "090ff99a4af4170ecff958ac8cf4a2f7bcb64669794a361538c50790f04efbd6"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Drifting Snow"
     },
     {
       "id": "solar-window",
@@ -553,15 +599,17 @@
       "assetId": "327CD5FC-E2FF-55C3-B7B4-AFB219749AF6",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/solar-window.sldasset",
+        "path": "assets/Slide Studio/Window Light.sldasset",
         "bytes": 1624,
         "sha256": "9530dbf2367d3380570eb5a2d8de32afd26985997c18cd2b7a7d95cd26467b1c"
       },
       "preview": {
-        "path": "assets/studio/solar-window.webp",
+        "path": "assets/Slide Studio/Window Light.webp",
         "bytes": 664584,
         "sha256": "aaa81146e7cc97b2c0cd7394a47d8155757ef864ebd8f0e235fed9103bf45db5"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Window Light"
     },
     {
       "id": "spark-shower",
@@ -576,15 +624,17 @@
       "assetId": "E4219809-FF5B-55E1-8C76-184B93118390",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/spark-shower.sldasset",
+        "path": "assets/Slide Studio/Starbursts.sldasset",
         "bytes": 3201,
         "sha256": "9aed30c23eb65c295d1611c36c70b90704eeffde7c0ff6a0989df6c9617bd54c"
       },
       "preview": {
-        "path": "assets/studio/spark-shower.webp",
+        "path": "assets/Slide Studio/Starbursts.webp",
         "bytes": 183754,
         "sha256": "0048678d1c225809560995da96b91aab94d960b5150442ca72c6f319da89b937"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Starbursts"
     },
     {
       "id": "spectral",
@@ -599,15 +649,17 @@
       "assetId": "91993980-749D-5229-8828-31381D2D7603",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/spectral.sldasset",
+        "path": "assets/Slide Studio/Spectrum Title.sldasset",
         "bytes": 2002,
         "sha256": "cf0970741cebe99d5de853f3466b169c3d57ae11d22e2209def84c28a746da35"
       },
       "preview": {
-        "path": "assets/studio/spectral.webp",
+        "path": "assets/Slide Studio/Spectrum Title.webp",
         "bytes": 514496,
         "sha256": "6d5deead7959b05b09d402abfd4ec950660af7e1042ca61c6cf50a1343d2aee1"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Spectrum Title"
     },
     {
       "id": "split-baseline",
@@ -622,15 +674,17 @@
       "assetId": "386D9198-CE12-524F-A162-627C7CA7D2DC",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/split-baseline.sldasset",
+        "path": "assets/Slide Studio/Split Baseline.sldasset",
         "bytes": 1846,
         "sha256": "19fbcbd23375a4ed25c75b3e5327ff7fa69918f59cc25fb849cddd851015c66a"
       },
       "preview": {
-        "path": "assets/studio/split-baseline.webp",
+        "path": "assets/Slide Studio/Split Baseline.webp",
         "bytes": 69796,
         "sha256": "11a131f6059f89c2b1d5334a68760b4527d27416aab4dd1d241335c3b7d5d011"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Split Baseline"
     },
     {
       "id": "subtitle-cue",
@@ -645,15 +699,17 @@
       "assetId": "371E797D-B73F-55D1-9AEA-801C18C4BA76",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/subtitle-cue.sldasset",
+        "path": "assets/Slide Studio/Subtitle Cue.sldasset",
         "bytes": 1834,
         "sha256": "2778e21537382a292f021e1d2611fde97934b3068e4932b1a6f6ead07905355e"
       },
       "preview": {
-        "path": "assets/studio/subtitle-cue.webp",
+        "path": "assets/Slide Studio/Subtitle Cue.webp",
         "bytes": 23338,
         "sha256": "476d6a8a2f720da5ed31374ce4993b4d6650cac35fce03140fdc69f0fe1c7f66"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Subtitle Cue"
     },
     {
       "id": "tide-paper",
@@ -668,15 +724,17 @@
       "assetId": "176FC3C1-AFD4-5C4A-B821-26BDDF100265",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/tide-paper.sldasset",
+        "path": "assets/Slide Studio/Tidal Contours.sldasset",
         "bytes": 2998,
         "sha256": "c5a3c72487106048a1169779e210798311b31aa47a9f6e4cd1b6cf9eb3e2be75"
       },
       "preview": {
-        "path": "assets/studio/tide-paper.webp",
+        "path": "assets/Slide Studio/Tidal Contours.webp",
         "bytes": 613440,
         "sha256": "85b71340ae8e497a01a19b78bf0a61d2f4aaefe5225eca031c604de44ae4311b"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Tidal Contours"
     },
     {
       "id": "type-register",
@@ -691,15 +749,17 @@
       "assetId": "31977D10-1CFF-5163-BBA8-B3E855B9391B",
       "kind": "code_animation",
       "asset": {
-        "path": "assets/studio/type-register.sldasset",
+        "path": "assets/Slide Studio/Color Registration.sldasset",
         "bytes": 1861,
         "sha256": "9be9a45b044d2f0102bba21d0adf6fb63ac76822be98c9ff95871453570af015"
       },
       "preview": {
-        "path": "assets/studio/type-register.webp",
+        "path": "assets/Slide Studio/Color Registration.webp",
         "bytes": 94716,
         "sha256": "c324c5baf14a578b7b8751a0724d5186a0d1aa1da6ccc1fe46c8f9cdff06abe1"
-      }
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Color Registration"
     }
   ]
 }

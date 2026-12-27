@@ -38,8 +38,8 @@
 
 | 文字入场 | 粒子与空间 | 流动背景 |
 | :---: | :---: | :---: |
-| ![Prism Reveal](assets/studio/prism-reveal.webp) | ![Particle Halo](assets/studio/particles.webp) | ![Drifting Aurora](assets/studio/aurora.webp) |
-| [Prism Reveal](assets/studio/prism-reveal.sldasset) | [Particle Halo](assets/studio/particles.sldasset) | [Drifting Aurora](assets/studio/aurora.sldasset) |
+| ![Prism Reveal](assets/Slide%20Studio/Prism%20Reveal.webp) | ![Particle Halo](assets/Slide%20Studio/Particle%20Halo.webp) | ![Drifting Aurora](assets/Slide%20Studio/Drifting%20Aurora.webp) |
+| [Prism Reveal](assets/Slide%20Studio/Prism%20Reveal.sldasset) | [Particle Halo](assets/Slide%20Studio/Particle%20Halo.sldasset) | [Drifting Aurora](assets/Slide%20Studio/Drifting%20Aurora.sldasset) |
 
 ## 用一句话起稿，再把设计改到满意
 
