@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "generation": 1,
+  "repository": "zhiluo20/slide-studio-releases",
+  "assetSchemaVersion": "0.2",
+  "sources": [
+    "studio",
+    "codrops",
+    "uiverse",
+    "react-bits",
+    "ludion"
+  ],
+  "assets": [
+    {
+      "id": "aurora",
+      "source": "studio",
+      "revision": "4602ae7b847692ed8db9270268b9163e0a3845a52479e1c9b5e7fa4be583ba8e",
+      "title": "漫游极光",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "BAE53A19-E0E7-5DF9-8931-B71E70F604A3",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/aurora.sldasset",
+        "bytes": 1840,
+        "sha256": "1d704b8163fa939f86e6a7e878ca19ae1f46a5b991a4d1f88fd3a7aaeba64a1c"
+      },
+      "preview": {
+        "path": "assets/studio/aurora.webp",
+        "bytes": 511008,
+        "sha256": "f27a0d902d401fd5d645b256442e859a6165b65a0e16be949b2d04b217e4eee7"
+      }
+    },
+    {
+      "id": "bloom-canopy",
+      "source": "studio",
+      "revision": "d927e6a524592c34a865774317005f694cababb1b984c63f1074b8c34453e0d8",
+      "title": "林隙斑光",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "B9AC719E-F1CE-5A89-9283-0B99E9FD6F4F",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/bloom-canopy.sldasset",
+        "bytes": 1645,
+        "sha256": "438f3677d3cd08cd45c7af833ae40be5e6d57434b2b6453a1d5fa41873365334"
+      },
+      "preview": {
+        "path": "assets/studio/bloom-canopy.webp",
+        "bytes": 454076,
+        "sha256": "f50974a22be1196a4b897effbb37ffec50dc0bc9d7795e31bbac8e5de2da87ca"
+      }
+    },
+    {
+      "id": "blueprint-scan",
+      "source": "studio",
+      "revision": "61eaa6a3396f60c0f763cbb5282ff31cb5cb9dc68c559c6e390ef6f48b83f737",
+      "title": "蓝图巡检",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "1E6C7009-C7C7-5372-98C8-9CEC9B1A46A9",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/blueprint-scan.sldasset",
+        "bytes": 1602,
+        "sha256": "8c9a348806643fe81e865961bee6c7ea5ff5f1d0a8dc3db4b410787761bb1061"
+      },
+      "preview": {
+        "path": "assets/studio/blueprint-scan.webp",
+        "bytes": 229530,
+        "sha256": "a8b4aa3a499e49e986c6bcb983bb230fa49997c09a52f5dab4d130de5de8d7a5"
+      }
+    },
+    {
+      "id": "ceramic-folds",
+      "source": "studio",
+      "revision": "edb62052dbc19f14e506edd36be7f703c7d209abc61f9c8811f9df0f3702bba6",
+      "title": "瓷白折面",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "873B2F12-A58B-52C4-B32E-480D6720A0F5",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/ceramic-folds.sldasset",
+        "bytes": 1595,
+        "sha256": "aa36ae34226994f6c7dfde6d1e9c281dc91e20f3c6d5ee78deebcfb89793c7bd"
+      },
+      "preview": {
+        "path": "assets/studio/ceramic-folds.webp",
+        "bytes": 281608,
+        "sha256": "c63a885c690967e7f10da0b8e82c7f03110ab0b31d7536a7745dae384dba05e3"
+      }
+    },
+    {
+      "id": "comet-trail",
+      "source": "studio",
+      "revision": "96b73dd8efdba21f88502d22fb6f0aa178f005a0e6d806235f71d7f1fc1ba874",
+      "title": "彗星余迹",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "78EC024D-1435-5ADF-98B5-68007E242638",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/comet-trail.sldasset",
+        "bytes": 3238,
+        "sha256": "d79116f2f5425848a4179152bac9acd6950c4cd35095523f1e28682547b88a2d"
+      },
+      "preview": {
+        "path": "assets/studio/comet-trail.webp",
+        "bytes": 474404,
+        "sha256": "1adfb8bb51750d7918fff67cde8d1b9e0e5316fb902398d9f249191bee48ec36"
+      }
+    },
+    {
+      "id": "dune-lines",
+      "source": "studio",
+      "revision": "8ae85bcf78a2e7e38fb25729d2871f4e3c44d8d0e14d8e2184800d3a618fca2f",
+      "title": "沙丘流线",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "F0416423-4D16-5BE4-9A74-FD1F44A67688",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/dune-lines.sldasset",
+        "bytes": 2365,
+        "sha256": "d6869be0f2f2d3b0d1f3ff9d5c78eeaae93f2970f4d7afc15e8167a8471ea887"
+      },
+      "preview": {
+        "path": "assets/studio/dune-lines.webp",
+        "bytes": 563108,
+        "sha256": "a707547281866fc081d1ea458c47008013f0af8a04fc7671176454687b8adc05"
+      }
+    },
+    {
+      "id": "elastic-track",
+      "source": "studio",
+      "revision": "d07c14e09c8c3aa7c3a90f85eb4642e08f26e8ce1ff3d0a66e0096e674610fbc",
+      "title": "字距回弹",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "CA3C1E04-5DCD-5217-AE85-54DA53FFEF84",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/elastic-track.sldasset",
+        "bytes": 1873,
+        "sha256": "9d81bb7e97321f7634cb9ba68ee238df954e54d7893e6f502e80711b1f9c4247"
+      },
+      "preview": {
+        "path": "assets/studio/elastic-track.webp",
+        "bytes": 50712,
+        "sha256": "13f0d818fb9b7470cb080f5a6d3e1e1d03d103a994677b0bf54f5cc608f5beed"
+      }
+    },
+    {
+      "id": "ember-rise",
+      "source": "studio",
+      "revision": "10321aa7a737765abaae4baf78d80bb8b49d25a36020a25010773ce218ad766b",
+      "title": "余烬上浮",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "E4086B7F-C596-5438-83FE-E4846C45B55E",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/ember-rise.sldasset",
+        "bytes": 4137,
+        "sha256": "c7f143bde09cd639ea6d0094f8295a93cb3b23510ceee87a16055abe1304f96e"
+      },
+      "preview": {
+        "path": "assets/studio/ember-rise.webp",
+        "bytes": 108514,
+        "sha256": "0e17d142b84d381f29ebb4b00bf9058a6788a1e88649eab0c6d035df0f5e2f11"
+      }
+    },
+    {
+      "id": "glacial-drift",
+      "source": "studio",
+      "revision": "14e7a642753335580eeff717b63a2c6a29cfa9445fc22068f5df7e090ae117dd",
+      "title": "冰层漂移",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "750A8656-5CAF-59C7-82A0-8F6CAE559548",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/glacial-drift.sldasset",
+        "bytes": 1717,
+        "sha256": "79f0bccd02f1120bfa05d380bb438f9fd3d91bba55cb51e0296114998ae9d093"
+      },
+      "preview": {
+        "path": "assets/studio/glacial-drift.webp",
+        "bytes": 630622,
+        "sha256": "9738a637b42d90262238de8d1e065fe8d3a2de8db145c995f1a34c9a45978c73"
+      }
+    },
+    {
+      "id": "hinged-headline",
+      "source": "studio",
+      "revision": "76b04284929a2b1f5dceecaadbc101a0b87324c1c0350ac94a75eb03f2ba29ff",
+      "title": "铰接标题",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "CBCAF66F-B02B-52D6-9F56-B32D2FDABF2C",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/hinged-headline.sldasset",
+        "bytes": 1713,
+        "sha256": "1cbc15707a80d5e8d4cd8c99d6a63c9dd52e1d746e27f3073d4aab880c72ca60"
+      },
+      "preview": {
+        "path": "assets/studio/hinged-headline.webp",
+        "bytes": 223610,
+        "sha256": "e2165c08ea52d6b3b04597a21c14876e58988bc222d5d076c576052aa27bd0ce"
+      }
+    },
+    {
+      "id": "ink-cut",
+      "source": "studio",
+      "revision": "1fb3179340b4361be826adac9d0c8b53259ecef3b12e4d4317eb5edbe3a0b335",
+      "title": "墨线开篇",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "92A22C14-5096-53F0-A9E2-6B0D8089CEE3",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/ink-cut.sldasset",
+        "bytes": 1714,
+        "sha256": "e6f9a45336067bd5840ba411138d0396394187bcc6d47f531654396cec73d0a8"
+      },
+      "preview": {
+        "path": "assets/studio/ink-cut.webp",
+        "bytes": 45788,
+        "sha256": "836ec1fb6abb34290ede0c0e0fa61bab6f9510170c39026a74ee7cd84e07f59d"
+      }
+    },
+    {
+      "id": "ink-pool",
+      "source": "studio",
+      "revision": "838b2c16a481b9e79d79f71bc2fb1beefe1f27164521ffe167885314cad137f6",
+      "title": "墨晕渗流",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "39492CFB-B421-5992-9808-CA47218D4806",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/ink-pool.sldasset",
+        "bytes": 1543,
+        "sha256": "f2fbf0827651e9bb09d6b8ea1c4daebbe99c905c94e6d9bada260e309e2a5395"
+      },
+      "preview": {
+        "path": "assets/studio/ink-pool.webp",
+        "bytes": 521062,
+        "sha256": "c326bcd1a345e8f363cd68928fa09bcea8069c487622d99852ff65c4f86a88d7"
+      }
+    },
+    {
+      "id": "ledger-counter",
+      "source": "studio",
+      "revision": "af439d796361f3ccfd5ce0f455972fd7c08cfb599e30572e49f73e03cf9caecc",
+      "title": "数字刻度",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "A692EFE3-9146-5258-AF53-5E49CB5540A9",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/ledger-counter.sldasset",
+        "bytes": 1937,
+        "sha256": "19e605a6c0674654f7d17be1c8e94076f2d9b43948e41d00b1ac934e999d840c"
+      },
+      "preview": {
+        "path": "assets/studio/ledger-counter.webp",
+        "bytes": 43434,
+        "sha256": "b0bfe741f170b17a33f094847dedc1dcef4fd304241a43008c788f795c215ee4"
+      }
+    },
+    {
+      "id": "margin-note",
+      "source": "studio",
+      "revision": "d5fb53303fe9d73183abaae7192cf2e4b3afad098215eab90883244358687333",
+      "title": "页边批注",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "D7C12CBE-3E70-5FF8-9C40-B2EA65370B41",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/margin-note.sldasset",
+        "bytes": 2232,
+        "sha256": "49da53c37ed48955aeaada2a510c2d7506c01b58a6169d7b1f2e8979191a9ec4"
+      },
+      "preview": {
+        "path": "assets/studio/margin-note.webp",
+        "bytes": 22664,
+        "sha256": "f41b7fd2565c6e7cc1dd01779c0faaa1c18feb0096b1713170f728b758f16660"
+      }
+    },
+    {
+      "id": "night-moire",
+      "source": "studio",
+      "revision": "bb97fa1ec481ce61cb015ea1d41a116de92d0a7d576c4f5f438280a2af0c28fb",
+      "title": "夜色莫尔",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "AA5A6FEA-67BA-550E-9B1D-AD59AB90AD1F",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/night-moire.sldasset",
+        "bytes": 1520,
+        "sha256": "f9b9ebf7bfaf8b0fcfa53e7f50ab6f1d2865e51b04d8dcc98dc0f540d71f3961"
+      },
+      "preview": {
+        "path": "assets/studio/night-moire.webp",
+        "bytes": 669562,
+        "sha256": "0e5fff1f4ade4b77aa8b1b79bb0bd822a6690354ed313993cbeca4b6d40d472a"
+      }
+    },
+    {
+      "id": "paper-confetti",
+      "source": "studio",
+      "revision": "fd04403eb83d6b45a33ba79e95ea48349fb9359629c1fc6528f367474ac81d42",
+      "title": "纸屑礼花",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "5C73C623-2D09-54D1-9D12-9DC228CA418F",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/paper-confetti.sldasset",
+        "bytes": 5043,
+        "sha256": "74c60a5dacaac1d8f07d09e7825a9ca82268692398e1baccd52d4e1dd68cf8c9"
+      },
+      "preview": {
+        "path": "assets/studio/paper-confetti.webp",
+        "bytes": 185838,
+        "sha256": "3d9782b842665b5b50aa9343dd593fd8187d80e5cb6a93c215530be6ebccf377"
+      }
+    },
+    {
+      "id": "particles",
+      "source": "studio",
+      "revision": "5d6e6e67818cda9c2b7cf6953242d9c0094cb28d5c682a4dc817f099ce0857bd",
+      "title": "粒子光环",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "4330D8C6-A8D8-5886-9E75-697DB32C32C8",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/particles.sldasset",
+        "bytes": 2039,
+        "sha256": "f0b9b0bfcd656371f8983aac36cdb6f722290485c8fa2cc83c9688f499b3a9f4"
+      },
+      "preview": {
+        "path": "assets/studio/particles.webp",
+        "bytes": 487750,
+        "sha256": "fa477cd8721fccc39bd47583bce5ac2488f89728747104718caf64fdf9849838"
+      }
+    },
+    {
+      "id": "pearl-buoy",
+      "source": "studio",
+      "revision": "b0c1e9a40be5977e2473ed57e567e1f89c1518f7961ee0247d25dd7b1d53a644",
+      "title": "泡珠浮升",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "A725DB75-9EC8-53DE-B88E-70DEEA0B04E7",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/pearl-buoy.sldasset",
+        "bytes": 3249,
+        "sha256": "7c3c5990a5482464051ee81948dd937cdef8ae11974ad4af24475cb68a6bd716"
+      },
+      "preview": {
+        "path": "assets/studio/pearl-buoy.webp",
+        "bytes": 324254,
+        "sha256": "5ec60dd682ab03d5fe8f48309fd1bac8e6636a24432daada7c32b9a30579665f"
+      }
+    },
+    {
+      "id": "pollen-cloud",
+      "source": "studio",
+      "revision": "d994260cf42a45fc57b2be25f0f2e1a112e70cb5059b7bcbeabc54088b61c110",
+      "title": "花粉浮游",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "C9DFDECE-F96E-5AB3-B73A-D1149851BCB1",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/pollen-cloud.sldasset",
+        "bytes": 4503,
+        "sha256": "d23cfd43aa830bd2fb36905956aa5c80aa97f95108e12253a673e23e50d3c484"
+      },
+      "preview": {
+        "path": "assets/studio/pollen-cloud.webp",
+        "bytes": 325634,
+        "sha256": "d09bb28a47637b16016ae01bb8fbc389470d73fbee9aa24f40b799087de7e492"
+      }
+    },
+    {
+      "id": "prism-reveal",
+      "source": "studio",
+      "revision": "bb06c641e5e936e5e2cfb1d5ac02aa18283fead35f558eeb3800b6d77472caa8",
+      "title": "棱镜开字",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "21F6B77A-44C8-5C26-ACAA-B865D3FA7CD8",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/prism-reveal.sldasset",
+        "bytes": 1871,
+        "sha256": "3a8b72273c145db754071b58c34cc5020fd1f337cb8b535b1e1d676a1640f37a"
+      },
+      "preview": {
+        "path": "assets/studio/prism-reveal.webp",
+        "bytes": 90904,
+        "sha256": "d4a3b1c2db8f7ac24b65707ce3122abfc0c371a3ff11e24016dc68a90c902061"
+      }
+    },
+    {
+      "id": "rain-threads",
+      "source": "studio",
+      "revision": "b1d3f8b431bfb9ab3dcd7eb347ec9d7818b18d1d340e71d2c63b8d0c878ba74d",
+      "title": "雨线连珠",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "44C1738A-DD3A-5E6C-AF49-CAFB5129FD8A",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/rain-threads.sldasset",
+        "bytes": 4460,
+        "sha256": "9ec6b7eef13bca22ed749ec35d2f8dfe7f6b4e49a4704b06d3409f253e8dad45"
+      },
+      "preview": {
+        "path": "assets/studio/rain-threads.webp",
+        "bytes": 432036,
+        "sha256": "db32b0a2b15d1882318b61033c1134dac6073366f7c523ea93286d905a4f0988"
+      }
+    },
+    {
+      "id": "signal-matrix",
+      "source": "studio",
+      "revision": "5618a96663c0cc7e014afcd4b5e34b07c4ddcf2b91a077832ca6ed9aae1a4b99",
+      "title": "信号点阵",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "66DD3F26-0E45-501C-994D-18E95C2BB9D5",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/signal-matrix.sldasset",
+        "bytes": 4476,
+        "sha256": "bbdc7ec6b8fed70ca339add114883bd9e24643e166d47efd38fcbf17b1d2f2e9"
+      },
+      "preview": {
+        "path": "assets/studio/signal-matrix.webp",
+        "bytes": 510510,
+        "sha256": "161f7ef52f489d6f2ad05e2cb02af644aff43216429f9cd164c6302528959501"
+      }
+    },
+    {
+      "id": "snow-drift",
+      "source": "studio",
+      "revision": "8f298bca4fe3d66eb9a2294eb5202177853760d849b999686efe5290cd89fec2",
+      "title": "斜落雪尘",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "87F53FCE-BFD2-5362-A179-D421E85EE354",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/snow-drift.sldasset",
+        "bytes": 4734,
+        "sha256": "899920ac2978917cc2745b01189195685bb477b8ad6c096ac26110100f4706bc"
+      },
+      "preview": {
+        "path": "assets/studio/snow-drift.webp",
+        "bytes": 133470,
+        "sha256": "090ff99a4af4170ecff958ac8cf4a2f7bcb64669794a361538c50790f04efbd6"
+      }
+    },
+    {
+      "id": "solar-window",
+      "source": "studio",
+      "revision": "024b5ac996c5d1d1cb1df4fb63603b36196fa6f6a35f8992da657020b695c988",
+      "title": "日照窗格",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "327CD5FC-E2FF-55C3-B7B4-AFB219749AF6",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/solar-window.sldasset",
+        "bytes": 1624,
+        "sha256": "9530dbf2367d3380570eb5a2d8de32afd26985997c18cd2b7a7d95cd26467b1c"
+      },
+      "preview": {
+        "path": "assets/studio/solar-window.webp",
+        "bytes": 664584,
+        "sha256": "aaa81146e7cc97b2c0cd7394a47d8155757ef864ebd8f0e235fed9103bf45db5"
+      }
+    },
+    {
+      "id": "spark-shower",
+      "source": "studio",
+      "revision": "9bf95e1907b5e72f1d3ce80748dbd8c2e650c4ba346208d2f5714c1e3cca03b3",
+      "title": "棱星闪烁",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "E4219809-FF5B-55E1-8C76-184B93118390",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/spark-shower.sldasset",
+        "bytes": 3201,
+        "sha256": "9aed30c23eb65c295d1611c36c70b90704eeffde7c0ff6a0989df6c9617bd54c"
+      },
+      "preview": {
+        "path": "assets/studio/spark-shower.webp",
+        "bytes": 183754,
+        "sha256": "0048678d1c225809560995da96b91aab94d960b5150442ca72c6f319da89b937"
+      }
+    },
+    {
+      "id": "spectral",
+      "source": "studio",
+      "revision": "a75aa6a7adfa9977cd16121fb81d75fdd9855bb56ac5b9ca2725c73f32c42ccb",
+      "title": "光谱标题",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "91993980-749D-5229-8828-31381D2D7603",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/spectral.sldasset",
+        "bytes": 2002,
+        "sha256": "cf0970741cebe99d5de853f3466b169c3d57ae11d22e2209def84c28a746da35"
+      },
+      "preview": {
+        "path": "assets/studio/spectral.webp",
+        "bytes": 514496,
+        "sha256": "6d5deead7959b05b09d402abfd4ec950660af7e1042ca61c6cf50a1343d2aee1"
+      }
+    },
+    {
+      "id": "split-baseline",
+      "source": "studio",
+      "revision": "945adc6903e83ccf5b2eabf5dccb2ca7666cbbfb5f7b7ba98e8370e3c91fb556",
+      "title": "上下合字",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "386D9198-CE12-524F-A162-627C7CA7D2DC",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/split-baseline.sldasset",
+        "bytes": 1846,
+        "sha256": "19fbcbd23375a4ed25c75b3e5327ff7fa69918f59cc25fb849cddd851015c66a"
+      },
+      "preview": {
+        "path": "assets/studio/split-baseline.webp",
+        "bytes": 69796,
+        "sha256": "11a131f6059f89c2b1d5334a68760b4527d27416aab4dd1d241335c3b7d5d011"
+      }
+    },
+    {
+      "id": "subtitle-cue",
+      "source": "studio",
+      "revision": "ea5bbd5310ba9a9775aa403b5183a4693c8ed00c170c98bb0391468241857198",
+      "title": "字幕入场",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "371E797D-B73F-55D1-9AEA-801C18C4BA76",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/subtitle-cue.sldasset",
+        "bytes": 1834,
+        "sha256": "2778e21537382a292f021e1d2611fde97934b3068e4932b1a6f6ead07905355e"
+      },
+      "preview": {
+        "path": "assets/studio/subtitle-cue.webp",
+        "bytes": 23338,
+        "sha256": "476d6a8a2f720da5ed31374ce4993b4d6650cac35fce03140fdc69f0fe1c7f66"
+      }
+    },
+    {
+      "id": "tide-paper",
+      "source": "studio",
+      "revision": "13929c6d2f0e6f2280e504d2c86172742d11835bd9edf4fd444de552601f468e",
+      "title": "潮汐纸纹",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "176FC3C1-AFD4-5C4A-B821-26BDDF100265",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/tide-paper.sldasset",
+        "bytes": 2998,
+        "sha256": "c5a3c72487106048a1169779e210798311b31aa47a9f6e4cd1b6cf9eb3e2be75"
+      },
+      "preview": {
+        "path": "assets/studio/tide-paper.webp",
+        "bytes": 613440,
+        "sha256": "85b71340ae8e497a01a19b78bf0a61d2f4aaefe5225eca031c604de44ae4311b"
+      }
+    },
+    {
+      "id": "type-register",
+      "source": "studio",
+      "revision": "63bc63f60641522616add880e7ed146dd1281083dacf8112d7b95498b8acc312",
+      "title": "套印错位",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "31977D10-1CFF-5163-BBA8-B3E855B9391B",
+      "kind": "code_animation",
+      "asset": {
+        "path": "assets/studio/type-register.sldasset",
+        "bytes": 1861,
+        "sha256": "9be9a45b044d2f0102bba21d0adf6fb63ac76822be98c9ff95871453570af015"
+      },
+      "preview": {
+        "path": "assets/studio/type-register.webp",
+        "bytes": 94716,
+        "sha256": "c324c5baf14a578b7b8751a0724d5186a0d1aa1da6ccc1fe46c8f9cdff06abe1"
+      }
+    }
+  ]
+}
