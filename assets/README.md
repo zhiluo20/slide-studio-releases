@@ -1,14 +1,31 @@
 # Slide Studio 动效素材库
 
-[文字动效](#文字动效-typography) · [粒子动效](#粒子动效-particles) · [背景动效](#背景动效-backgrounds) · [素材索引](catalog.json) · [精选模板](../templates/README.md) · [English](#english)
+[互动组件](#互动组件-interactive-components) · [文字动效](#文字动效-typography) · [粒子动效](#粒子动效-particles) · [背景动效](#背景动效-backgrounds) · [素材索引](catalog.json) · [精选模板](../templates/README.md) · [English](#english)
 
-30 件可单独使用的原创动效。**点图看动画，点名字下载可编辑的素材。**
+38 件可单独使用的原创动效。**点图看动画，点名字下载可编辑的素材。**
 
 | 文字 · Typography | 粒子 · Particles | 背景 · Backgrounds |
 | :---: | :---: | :---: |
 | ![动图：棱镜开字 · Prism Reveal](Slide%20Studio/Prism%20Reveal.webp)<br>**[棱镜开字](Slide%20Studio/Prism%20Reveal.sldasset)**<br>[Prism Reveal](Slide%20Studio/Prism%20Reveal.sldasset) · 4.5 s | ![动图：粒子光环 · Particle Halo](Slide%20Studio/Particle%20Halo.webp)<br>**[粒子光环](Slide%20Studio/Particle%20Halo.sldasset)**<br>[Particle Halo](Slide%20Studio/Particle%20Halo.sldasset) · 8.8 s | ![动图：漫游极光 · Drifting Aurora](Slide%20Studio/Drifting%20Aurora.webp)<br>**[漫游极光](Slide%20Studio/Drifting%20Aurora.sldasset)**<br>[Drifting Aurora](Slide%20Studio/Drifting%20Aurora.sldasset) · 12 s |
 
-在 GitHub 文件页下载原始 `.sldasset`，再插入 Slide Studio。每件素材保留独立的 HTML 和 CSS，旁边的秒数是 `.webp` 预览片段的长度。画布铺底建议使用 1920 × 1080。
+在 GitHub 文件页下载原始 `.sldasset`，再插入 Slide Studio。文字、粒子和背景动效保留可编辑的 HTML 和 CSS。秒数表示 `.webp` 预览时长。画布铺底建议使用 1920 × 1080。
+
+## 互动组件 Interactive components
+
+这些组件使用 JavaScript 或 GLSL。请在 Mac 上试播互动。iPad 可保留、编辑和导出代码，现场放映时请勿依赖这些自定义组件。
+
+Try these JavaScript and GLSL interactions on a Mac. You can keep, edit and export the code on iPad, but do not rely on live playback of these components there.
+
+| 预览 · Preview | 操作 · How to interact |
+| :---: | :--- |
+| ![动图：熔钛 · Molten Type](Slide%20Studio/Molten%20Type.webp)<br>5 s | **[熔钛](Slide%20Studio/Molten%20Type.sldasset) · [Molten Type](Slide%20Studio/Molten%20Type.sldasset)** · JavaScript<br>滑动牵引钛面反光，按住拖展字形，松手看波纹掠过拉丝表面。<br>Move the pointer to steer the glint across brushed titanium. Drag to stretch the letters, then release to send a ripple across them. |
+| ![动图：风起金沙 · Spindrift](Slide%20Studio/Spindrift.webp)<br>5 s | **[风起金沙](Slide%20Studio/Spindrift.sldasset) · [Spindrift](Slide%20Studio/Spindrift.sldasset)** · JavaScript<br>移动指针轻拨浮沙，按住拖动牵引沙脊，松手后沙粒随回风扬起、缓缓落定。<br>Brush the loose sand with the pointer. Drag to pull the dune crest, then release to watch the grains lift and settle. |
+| ![动图：玄岩潮池 · Tidepool](Slide%20Studio/Tidepool.webp)<br>5 s | **[玄岩潮池](Slide%20Studio/Tidepool.sldasset) · [Tidepool](Slide%20Studio/Tidepool.sldasset)** · JavaScript<br>移动指尖拂动水面，按下压出水窝，拖动推起浪脊。松手后，余波沿玄岩折返，渐归缓潮。<br>Press to make a hollow in the water and drag to raise a wave. Release and watch the ripples bounce off the basalt. |
+| ![动图：金梭织锦 · Brocade](Slide%20Studio/Brocade.webp)<br>5 s | **[金梭织锦](Slide%20Studio/Brocade.sldasset) · [Brocade](Slide%20Studio/Brocade.sldasset)** · JavaScript<br>移动指尖拨动靛蓝经丝，按住提经，横拖引梭，折返换口。松手打纬，织过的金线留在山纹里。<br>Hold to lift the indigo warp threads. Drag the shuttle across and back, then release to set a gold thread into the mountain pattern. |
+| ![动图：弦桥余振 · Resonance](Slide%20Studio/Resonance.webp)<br>5 s | **[弦桥余振](Slide%20Studio/Resonance.sldasset) · [Resonance](Slide%20Studio/Resonance.sldasset)** · JavaScript<br>沿弦移动，按住最近的一根弦上下拖动。松手观察波在两端反射、邻弦稍后响应，直至振动消退。无声。<br>Drag a string up or down and release it. Watch the wave reflect at both ends and the neighboring strings begin to vibrate. No sound. |
+| ![动图：偏振应力纹 · Stress Light](Slide%20Studio/Stress%20Light.webp)<br>5 s | **[偏振应力纹](Slide%20Studio/Stress%20Light.sldasset) · [Stress Light](Slide%20Studio/Stress%20Light.sldasset)** · GLSL<br>移动指针观察偏振明暗，按住并沿试片拖动施加点载荷，靠近孔缘时彩纹聚拢，松开恢复轻预载。仅作定性示意。<br>Drag to apply a point load to the specimen. Colored fringes crowd around the hole. Release to restore the light preload. Qualitative illustration only. |
+| ![动图：折光透镜 · Refract](Slide%20Studio/Refract.webp)<br>5 s | **[折光透镜](Slide%20Studio/Refract.sldasset) · [Refract](Slide%20Studio/Refract.sldasset)** · JavaScript<br>移动指针引导透镜；按住拖动可以改变凸度和反光，松手后自然回稳。<br>Guide the lens with the pointer. Drag to change its curvature and reflections, then release to let it settle. |
+| ![动图：桥吊定位 · Gantry](Slide%20Studio/Gantry.webp)<br>5 s | **[桥吊定位](Slide%20Studio/Gantry.sldasset) · [Gantry](Slide%20Studio/Gantry.sldasset)** · JavaScript<br>移动指针引导检修灯。按住解除制动，横拖移车，纵拖收放钢索。松手后机壳继续摆动；对准任一底座的槽口下放，绿灯亮起即落座。<br>Move the pointer to aim the inspection light. Hold to release the brake. Drag sideways to move the trolley or vertically to raise and lower the load. The load keeps swinging after release. Lower it into either slot until the green light comes on. |
 
 ## 文字动效 Typography
 
@@ -57,8 +74,8 @@
 
 ## English
 
-Browse 30 original Slide Studio effects. Expand each category to see the remaining nine previews. The three featured effects are shown at the top.
+Browse 38 original Slide Studio effects. Explore the [interactive components](#互动组件-interactive-components) or expand the typography, particle and background galleries.
 
-Select a name to open the editable `.sldasset`, then download the raw file and insert it into Slide Studio. The animated WebP shows a short preview. All items retain editable HTML and CSS. Backgrounds are full-canvas animation objects, not replacements for the slide background.
+Select a name to open the editable `.sldasset`, then download the raw file and insert it into Slide Studio. The animated WebP shows a short preview. Typography, particle and background effects retain editable HTML and CSS. Interactive components use JavaScript or GLSL. Backgrounds are full-canvas animation objects, not replacements for the slide background.
 
 [Templates](../templates/README.md#english) · [来源与校验值 · Source and checksums](catalog.json) — 每件素材和动图各有独立的 SHA-256。未注明单件许可不代表授权再分发。 A missing license is not permission to redistribute.

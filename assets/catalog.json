@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generation": 2,
+  "generation": 3,
   "repository": "zhiluo20/slide-studio-releases",
   "assetSchemaVersion": "0.2",
   "sources": [
@@ -760,6 +760,206 @@
       },
       "sourceName": "Slide Studio",
       "englishName": "Color Registration"
+    },
+    {
+      "id": "molten-type",
+      "source": "studio",
+      "revision": "0bd5e66e7c72be65084a52d11e742cdd000fa1b299886ea055cdea5782017599",
+      "title": "熔钛 · Molten Type",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "79B9CD01-C80A-4B87-9F37-3AA28043D065",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Molten Type.sldasset",
+        "bytes": 24763,
+        "sha256": "0690b0ae5e1ac9ab8a6c6d8b8ddc400b76210ef93e65d5aaca3ba0d434c58d72"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Molten Type.webp",
+        "bytes": 1897426,
+        "sha256": "6064b5c3b0cbb91bf1f896d6afef67e256cfb9c0e7cce091ea261168e797c2d1"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Molten Type"
+    },
+    {
+      "id": "spindrift",
+      "source": "studio",
+      "revision": "e31dfc7a2299e4dff2fbd11d5b5b10734bf6aeb233194e53b2c7f65e0436eafb",
+      "title": "风起金沙 · Spindrift",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "FFD0AE42-9A17-4639-AF8E-1B1E094B0351",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Spindrift.sldasset",
+        "bytes": 35848,
+        "sha256": "9cf7aa24e59c7a3fba7776bc025a4ed5d89e3423b00049adefb749a524dc003b"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Spindrift.webp",
+        "bytes": 1787868,
+        "sha256": "77d434b38961172e12c8a315a78c52b5ab919603ca1a5b0e95650bc209b41d16"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Spindrift"
+    },
+    {
+      "id": "tidepool",
+      "source": "studio",
+      "revision": "fbcb90e17840e5a99226ca30f86790d0e594a0438620a3d9f2170f4c7e9d8960",
+      "title": "玄岩潮池 · Tidepool",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "E81F36AC-C129-472D-B47B-C5C6AFF4D5BF",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Tidepool.sldasset",
+        "bytes": 39421,
+        "sha256": "7784ac0592f4c1104dd9e479d4b96b18478291b95a9f5ef97d46cd46b9e815f3"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Tidepool.webp",
+        "bytes": 4244090,
+        "sha256": "1eaf0ef0e5934bf282ade68448c8bd19515bb88fcabcf1bbf010799251a59849"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Tidepool"
+    },
+    {
+      "id": "brocade",
+      "source": "studio",
+      "revision": "f7f150b9b6425403a5b6c8f213a7d1f37a10cef639b1d5300d763a1d1467e2b8",
+      "title": "金梭织锦 · Brocade",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "6CEA61FB-CFB8-4594-99E1-FC1502A66EF4",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Brocade.sldasset",
+        "bytes": 55046,
+        "sha256": "6c93a943085798a9c367c5e10430f7ffbe9bf9b08486490bfab68ec98d61b7ee"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Brocade.webp",
+        "bytes": 2726406,
+        "sha256": "ad9b963e154386a447f4aae0e6770949a190402c022cc08c771e7b06c9cbeb95"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Brocade"
+    },
+    {
+      "id": "resonance",
+      "source": "studio",
+      "revision": "3597d3d0ff109cbf5533f1354bd2316c9e19979d31ea985698699f1492318c39",
+      "title": "弦桥余振 · Resonance",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "5AF91E2C-E705-488E-B4DF-C691431A2B1B",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Resonance.sldasset",
+        "bytes": 43252,
+        "sha256": "3845d3626cb5e03f62fc80da0a82ea4556b3542ddf99940cda6d447a3b3f4132"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Resonance.webp",
+        "bytes": 2614804,
+        "sha256": "51b5254a8df19ac9a8cc6794fb5549b7f2403817385c8f0d9ad0f7669f5675ae"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Resonance"
+    },
+    {
+      "id": "stress-light",
+      "source": "studio",
+      "revision": "adc38b0706008f8dca7bf6a9f6f30019661ea6d5f9b06bf13eca866d1732d70f",
+      "title": "偏振应力纹 · Stress Light",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "1376A5CC-EE03-4F2F-BE36-FAC9154306FA",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Stress Light.sldasset",
+        "bytes": 13679,
+        "sha256": "486f9c685f9d22ecf808be3f059fd40dea47cf70c3fed2fb96e15f6188b8e0c4"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Stress Light.webp",
+        "bytes": 1031982,
+        "sha256": "2fdc0783a686d6a2bd346d1087be08e088d8a3fa5a399ba624dd88f52d2f1a6c"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Stress Light"
+    },
+    {
+      "id": "refract",
+      "source": "studio",
+      "revision": "3ebdc1cb41a8bea3f1248e3de905737669a66a45630c95c8105c71d228c4dbad",
+      "title": "折光透镜 · Refract",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "12B21DF3-118E-4AB3-85E7-A7C3E8874A46",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Refract.sldasset",
+        "bytes": 18484,
+        "sha256": "1c45541f34a4a03100172da654cbea37fecd47371ee5a181a91a0a26c2c23e3b"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Refract.webp",
+        "bytes": 1526598,
+        "sha256": "f85ad82cbbfe364a9da31067dc1a621923f778dd38ae98fcaad39af1b3eb4d0a"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Refract"
+    },
+    {
+      "id": "gantry",
+      "source": "studio",
+      "revision": "7deb4c5d8c3c8208313129ab8fbfb90156fe80874c08e0dec1d9f70ab6481625",
+      "title": "桥吊定位 · Gantry",
+      "author": "Slide Studio",
+      "origin": null,
+      "license": null,
+      "notice": null,
+      "version": "1.0.0",
+      "assetId": "2654ED99-2AEF-4559-A07F-06F4D0ACF320",
+      "kind": "code_component",
+      "asset": {
+        "path": "assets/Slide Studio/Gantry.sldasset",
+        "bytes": 50687,
+        "sha256": "1075b5ebdae1e95a52c562b03be6a1a1818addd77b75bf066caeb3490e733861"
+      },
+      "preview": {
+        "path": "assets/Slide Studio/Gantry.webp",
+        "bytes": 1819456,
+        "sha256": "c1f71d54d4513f75e7fd4354a4e744140bff7c4c2114768cc2decad07d837888"
+      },
+      "sourceName": "Slide Studio",
+      "englishName": "Gantry"
     }
   ]
 }
