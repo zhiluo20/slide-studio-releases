@@ -105,7 +105,7 @@ AI 助手可以从材料梳理大纲、安排页面、生成讲稿，也可以�
 | **设计动效**<br>对象关键帧、代码动画、着色器和跨页背景 | PowerPoint · [动画计时](https://support.microsoft.com/en-us/powerpoint/set-the-start-time-and-speed-of-an-animation-effect)与 [Morph](https://support.microsoft.com/en-us/powerpoint/training/use-the-morph-transition-in-powerpoint)<br>Keynote · [构件与神奇移动](https://support.apple.com/guide/keynote/tan700f60676/mac) |
 | **现场放映**<br>虚拟会场换座预演，独立讲者与观众画面 | PowerPoint · [演示者视图](https://support.microsoft.com/en-us/powerpoint/training/use-presenter-view-in-powerpoint)<br>Keynote · [可自定义的演讲者显示器](https://support.apple.com/guide/keynote/present-on-a-separate-display-tana4da2681/mac) |
 | **演讲反馈**<br>按页回顾问题、实际回答和 AI 建议 | PowerPoint · [Speaker Coach 排练与反馈](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach)<br>Keynote · [旁白录制和回放](https://support.apple.com/guide/keynote/record-presentations-tan81813d552/mac) |
-| **开发与复用**<br>SDK 生成文稿；0.2 预览支持署名素材与独立 MCP 适配器 | PowerPoint · [VBA 编排动画](https://learn.microsoft.com/en-us/office/vba/api/powerpoint.sequence)与 Office 加载项<br>Keynote · [AppleScript 与外部智能体 MCP（测试版）](https://support.apple.com/guide/keynote/connect-external-agents-to-keynote-tan59af18df1/mac) |
+| **开发与复用**<br>SDK 生成文稿和带署名的素材，独立 MCP 适配器连接 Agent | PowerPoint · [VBA 编排动画](https://learn.microsoft.com/en-us/office/vba/api/powerpoint.sequence)与 Office 加载项<br>Keynote · [AppleScript 与外部智能体 MCP（测试版）](https://support.apple.com/guide/keynote/connect-external-agents-to-keynote-tan59af18df1/mac) |
 
 这里比较典型工作方式，不是排他性能力清单。功能因版本、设备、语言、地区及订阅而异。Keynote 的部分 AI 与智能体功能需要 Apple Creator Studio，PowerPoint 的 Copilot 功能取决于许可证。
 
@@ -117,30 +117,28 @@ AI 助手可以从材料梳理大纲、安排页面、生成讲稿，也可以�
 
 ### <img src="showcase/slide-studio-sdk.png" width="46" alt="SDK"> Slide Studio SDK
 
-**[公开版 0.1](https://github.com/zhiluo20/slide-studio-sdk#readme)** 可用 JavaScript 创建可编辑的文字演示稿。
-
-**0.2 设计预览**　用 JavaScript、TypeScript 或 Python 批量制作演示稿。设计师可以把作者、许可说明、参数和文字槽位随单件素材一起交付，下一位使用者能在保留署名的同时修改设计。
+**[SDK 0.2.0](https://github.com/zhiluo20/slide-studio-sdk/releases/tag/v0.2.0)**　用 JavaScript、TypeScript 或 Python 生成可编辑的演示文稿和可复用素材。设计师可以把作者、许可说明、参数和文字槽位随单件素材一起交付，下一位使用者能在保留署名的同时修改设计。
 
 | 光影提案 · Brand Concept | 纯色简报 · Business Brief |
 | :---: | :---: |
 | ![SDK 光影提案预览](showcase/sdk-identity.jpg) | ![SDK 纯色简报预览](showcase/sdk-brief.jpg) |
 
-[查看 24 页中文示例](https://github.com/zhiluo20/slide-studio-sdk/blob/main/README.zh-CN.md) · [下载原生模板](templates/)
+[下载核心包](https://github.com/zhiluo20/slide-studio-sdk/releases/download/v0.2.0/slidestudio-sdk-0.2.0.tgz) · [SHA-256 校验文件](https://github.com/zhiluo20/slide-studio-sdk/releases/download/v0.2.0/SHA256SUMS) · [查看 24 页中文示例](https://github.com/zhiluo20/slide-studio-sdk/blob/v0.2.0/README.zh-CN.md) · [下载原生模板](templates/)
 
-SDK 使用公开的文稿交换格式，不能读取 App 保存的受保护文稿。
+SDK 读写公开的 `.sld` 交换稿和 `.sldasset` 素材。App 保存的受保护文稿、私有演讲录音和仅供原生放映的 `.sldshow` 不在 SDK 的读写范围内。
 
 ### 让 Codex 和其他 Agent 接入文件工作流
 
-**开发预览**　可选的 MCP 适配器通过本地 stdio 连接 Codex 或其他兼容的 Agent。你指定工作目录后，Agent 就能在其中创建、检查和交换文件，无需接管当前编辑窗口。
+**[下载独立 MCP 适配器](https://github.com/zhiluo20/slide-studio-sdk/releases/download/v0.2.0/slidestudio-mcp-0.2.0.tgz)**　用本地 stdio 连接 Codex、Claude Code 或其他兼容客户端。你指定工作目录后，Agent 就能在其中创建、检查和交换文件，无需接管当前编辑窗口。
 
 <p align="center"><img src="showcase/mcp.png" alt="Codex 与兼容 Agent 通过本地 MCP 适配器读写用户指定目录中的文稿和素材" width="440"></p>
 
-[Codex 的 MCP 配置说明](https://developers.openai.com/codex/mcp/) · 适配器与核心 SDK 分开交付。公开下载入口随对应版本开放。
+[Codex 的 MCP 配置说明](https://developers.openai.com/codex/mcp/) · [适配器安装与配置](https://github.com/zhiluo20/slide-studio-sdk/blob/v0.2.0/adapters/mcp/README.md) · 适配器已包含同版本核心，无需重复安装。
 
 ## English
 
 **Slide Studio reimagines the presentation as an editable canvas, a live stage and a record of the conversation.** Build with motion, shape a story with AI, check the view from the audience, and revisit what people asked after the talk.
 
-[Watch the demo](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Download MP4](https://raw.githubusercontent.com/zhiluo20/slide-studio-releases/3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Editable templates](templates/README.md#english) · [Animated assets](assets/README.md#english) · [Developer SDK](https://github.com/zhiluo20/slide-studio-sdk#readme)
+[Watch the demo](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Download MP4](https://raw.githubusercontent.com/zhiluo20/slide-studio-releases/3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Editable templates](templates/README.md#english) · [Animated assets](assets/README.md#english) · [SDK 0.2.0 and optional MCP adapter](https://github.com/zhiluo20/slide-studio-sdk/releases/tag/v0.2.0)
 
 Mac, iPad, Windows and Linux® editions are planned for 2027. All screenshots show development builds. Model providers are identified for compatibility, not endorsement. Linux is a registered trademark of Linus Torvalds.
