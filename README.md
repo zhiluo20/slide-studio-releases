@@ -7,17 +7,15 @@
 <p align="center"><strong>重新定义演示文稿</strong></p>
 <p align="center">像设计网页一样设计动效，像导演一样排练现场。散场以后，还能回到每一个问题。</p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="120"><a href="#下载"><img src="showcase/links/download.svg" alt="" width="26" height="26"><br>下载</a></td>
-    <td align="center" width="120"><a href="templates/"><img src="showcase/links/templates.svg" alt="" width="26" height="26"><br>精选模板</a></td>
-    <td align="center" width="120"><a href="assets/"><img src="showcase/links/motion.svg" alt="" width="26" height="26"><br>动效素材</a></td>
-    <td align="center" width="120"><a href="#与-powerpointkeynote-对比"><img src="showcase/links/compare.svg" alt="" width="26" height="26"><br>功能对比</a></td>
-    <td align="center" width="120"><a href="https://github.com/zhiluo20/slide-studio-sdk#readme"><img src="showcase/links/sdk.svg" alt="" width="26" height="26"><br>SDK</a></td>
-    <td align="center" width="120"><a href="https://afdian.com/a/zhiluo20"><img src="showcase/links/sponsor.svg" alt="" width="26" height="26"><br>赞助作者</a></td>
-    <td align="center" width="120"><a href="README.en.md"><img src="showcase/links/english.svg" alt="" width="26" height="26"><br>English</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#下载"><img src="showcase/links/menu/zh-download.svg" width="84" height="60" alt="下载"></a>
+  <a href="templates/"><img src="showcase/links/menu/zh-templates.svg" width="84" height="60" alt="精选模板"></a>
+  <a href="assets/"><img src="showcase/links/menu/zh-motion.svg" width="84" height="60" alt="动效素材"></a>
+  <a href="#与-powerpointkeynote-对比"><img src="showcase/links/menu/zh-compare.svg" width="84" height="60" alt="功能对比"></a>
+  <a href="https://github.com/zhiluo20/slide-studio-sdk#readme"><img src="showcase/links/menu/zh-sdk.svg" width="84" height="60" alt="SDK"></a>
+  <a href="https://afdian.com/a/zhiluo20"><img src="showcase/links/menu/zh-sponsor.svg" width="84" height="60" alt="赞助作者"></a>
+  <a href="README.en.md"><img src="showcase/links/menu/zh-english.svg" width="84" height="60" alt="English"></a>
+</p>
 
 [![Slide Studio 放映片段：文字、粒子与光线依次登场](showcase/hero.webp)](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4)
 
@@ -31,16 +29,16 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>Mac · DMG</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>iPad · 横屏</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt=""><br><strong>Windows · x64</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux® · x64</strong></a></td>
+    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
+    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>横屏</strong></a></td>
+    <td align="center" width="29%"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt="Windows"><br><strong>x64</strong></a></td>
+    <td align="center" width="25%"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux®</strong></a></td>
   </tr>
 </table>
 
 <a name="release-status"></a>
 
-**计划于 2027 年推出，目前尚未提供安装包。** Mac 版适用于 macOS 15 及以上版本，支持 Apple 芯片和 Intel。Windows 和 Linux 计划提供 x64 版本。
+**计划于 2027 年推出，目前尚未提供安装包。** Mac 版适用于 macOS 15 及以上版本，支持 Apple 芯片和 Intel。iPad 版采用横屏布局。Windows 和 Linux 计划提供 x64 版本。
 
 安装包将在这里开放下载。现在可以先看[两套双语模板](templates/)和[30 件可单独下载的动效](assets/)。本页展示开发版本，平台功能与渲染效果可能有所不同。
 

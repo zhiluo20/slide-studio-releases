@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="60" viewBox="0 0 84 60" fill="none" stroke="#5964eb" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>下载</title>
+  <defs>
+    <linearGradient id="nav-download" gradientUnits="userSpaceOnUse" x1="3" y1="4" x2="21" y2="20">
+      <stop offset="0%" stop-color="#2475ed"/>
+      <stop offset="100%" stop-color="#8657ee"/>
+    </linearGradient>
+    <style>@media (prefers-color-scheme:dark){#nav-download stop{stop-color:#388cff}#nav-download stop+stop{stop-color:#9a75ff}}@media (prefers-color-scheme:dark){text{fill:#68adff}}</style>
+  </defs>
+  <g transform="translate(30 4)" stroke="url(#nav-download)">
+    <path d="M12 15V3"/>
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+    <path d="m7 10 5 5 5-5"/>
+  </g>
+  <text x="42" y="48" text-anchor="middle" stroke="none" fill="#1761b9" font-family="system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="600">下载</text>
+</svg>

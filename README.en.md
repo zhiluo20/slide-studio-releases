@@ -7,17 +7,15 @@
 <p align="center"><strong>Rethink what a presentation can be</strong></p>
 <p align="center">Design animations the way you’d design a website. Rehearse like a director. When the room empties, revisit every question.</p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="120"><a href="#downloads"><img src="showcase/links/download.svg" alt="" width="26" height="26"><br>Download</a></td>
-    <td align="center" width="120"><a href="templates/README.md#english" title="Featured templates"><img src="showcase/links/templates.svg" alt="" width="26" height="26"><br>Templates</a></td>
-    <td align="center" width="120"><a href="assets/README.md#english" title="Motion assets"><img src="showcase/links/motion.svg" alt="" width="26" height="26"><br>Assets</a></td>
-    <td align="center" width="120"><a href="#how-slide-studio-compares-with-powerpoint-and-keynote"><img src="showcase/links/compare.svg" alt="" width="26" height="26"><br>Compare</a></td>
-    <td align="center" width="120"><a href="https://github.com/zhiluo20/slide-studio-sdk#readme"><img src="showcase/links/sdk.svg" alt="" width="26" height="26"><br>SDK</a></td>
-    <td align="center" width="120"><a href="https://afdian.com/a/zhiluo20" title="Sponsor the developer on Afdian"><img src="showcase/links/sponsor.svg" alt="" width="26" height="26"><br>Sponsor</a></td>
-    <td align="center" width="120"><a href="README.md"><img src="showcase/links/english.svg" alt="" width="26" height="26"><br>简体中文</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="#downloads"><img src="showcase/links/menu/en-download.svg" width="84" height="60" alt="Download"></a>
+  <a href="templates/README.md#english" title="Featured templates"><img src="showcase/links/menu/en-templates.svg" width="84" height="60" alt="Templates"></a>
+  <a href="assets/README.md#english" title="Motion assets"><img src="showcase/links/menu/en-motion.svg" width="84" height="60" alt="Assets"></a>
+  <a href="#how-slide-studio-compares-with-powerpoint-and-keynote"><img src="showcase/links/menu/en-compare.svg" width="84" height="60" alt="Compare"></a>
+  <a href="https://github.com/zhiluo20/slide-studio-sdk#readme"><img src="showcase/links/menu/en-sdk.svg" width="84" height="60" alt="SDK"></a>
+  <a href="https://afdian.com/a/zhiluo20" title="Sponsor the developer on Afdian"><img src="showcase/links/menu/en-sponsor.svg" width="84" height="60" alt="Sponsor"></a>
+  <a href="README.md"><img src="showcase/links/menu/en-english.svg" width="84" height="60" alt="简体中文"></a>
+</p>
 
 [![Slide Studio demo: text, particles and light appear in sequence](showcase/hero.webp)](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4)
 
@@ -31,16 +29,16 @@ Imagine you’re pitching a festival of lights. Ask AI to help shape the story, 
 
 <table align="center">
   <tr>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>Mac · DMG</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>iPad · Landscape</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt=""><br><strong>Windows · x64</strong></a></td>
-    <td align="center" width="215"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux® · x64</strong></a></td>
+    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
+    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>App</strong></a></td>
+    <td align="center" width="29%"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt="Windows"><br><strong>x64</strong></a></td>
+    <td align="center" width="25%"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux®</strong></a></td>
   </tr>
 </table>
 
 <a name="release-status"></a>
 
-**Planned for 2027. No installers are available yet.** macOS 15 or later · Apple silicon and Intel. Windows and Linux builds are planned for x64.
+**Planned for 2027. No installers are available yet.** macOS 15 or later · Apple silicon and Intel. The iPad app uses a landscape layout. Windows and Linux builds are planned for x64.
 
 Installers will be available here. In the meantime, explore [two bilingual templates](templates/) and [30 motion assets you can download individually](assets/). This page shows development builds. Features and rendering may vary by platform.
 

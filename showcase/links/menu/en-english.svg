@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="60" viewBox="0 0 84 60" fill="none" stroke="#5964eb" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <title>简体中文</title>
+  <defs>
+    <linearGradient id="nav-english" gradientUnits="userSpaceOnUse" x1="3" y1="4" x2="21" y2="20">
+      <stop offset="0%" stop-color="#2475ed"/>
+      <stop offset="100%" stop-color="#8657ee"/>
+    </linearGradient>
+    <style>@media (prefers-color-scheme:dark){#nav-english stop{stop-color:#388cff}#nav-english stop+stop{stop-color:#9a75ff}}@media (prefers-color-scheme:dark){text{fill:#68adff}}</style>
+  </defs>
+  <g transform="translate(30 4)" stroke="url(#nav-english)">
+    <circle cx="12" cy="12" r="10"/>
+    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+    <path d="M2 12h20"/>
+  </g>
+  <text x="42" y="48" text-anchor="middle" stroke="none" fill="#1761b9" font-family="system-ui,-apple-system,sans-serif" font-size="13.25" font-weight="600">简体中文</text>
+</svg>
