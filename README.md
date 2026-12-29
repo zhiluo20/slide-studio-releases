@@ -29,7 +29,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
+    <td align="center" width="23%"><a href="https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
     <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>横屏</strong></a></td>
     <td align="center" width="29%"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt="Windows"><br><strong>x64</strong></a></td>
     <td align="center" width="25%"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux®</strong></a></td>
@@ -38,9 +38,11 @@
 
 <a name="release-status"></a>
 
-**计划于 2027 年推出，目前尚未提供安装包。** Mac 版适用于 macOS 15 及以上版本，支持 Apple 芯片和 Intel。iPad 版采用横屏布局。Windows 和 Linux 计划提供 x64 版本。
+**macOS 1.0.0（20）现已发布。** 适用于 macOS 15 及以上版本，支持 Apple 芯片和 Intel。安装包已通过 Apple 公证。
 
-安装包将在这里开放下载。现在可以先看[两套双语模板](templates/)和[30 件可单独下载的动效](assets/)。本页展示开发版本，平台功能与渲染效果可能有所不同。
+[下载 DMG](https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg) · [SHA-256 校验文件](https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg.sha256) · [发行说明](https://github.com/zhiluo20/slide-studio-releases/releases/tag/v1.0.0-20)。iPadOS、Windows 和 Linux 版本尚未正式开放下载。
+
+也可以探索[两套双语模板](templates/)和[30 件可单独下载的动效](assets/)。平台功能与渲染效果可能有所不同。
 
 ## 网页级动效，保留每一层的编辑权
 

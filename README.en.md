@@ -29,7 +29,7 @@ Imagine you’re pitching a festival of lights. Ask AI to help shape the story, 
 
 <table align="center">
   <tr>
-    <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
+    <td align="center" width="23%"><a href="https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg"><img src="showcase/links/macos-name.svg" height="40" alt="macOS"><br><strong>DMG</strong></a></td>
     <td align="center" width="23%"><a href="#release-status"><img src="showcase/links/ipados-name.svg" height="40" alt="iPadOS"><br><strong>App</strong></a></td>
     <td align="center" width="29%"><a href="#release-status"><img src="showcase/links/windows-name.svg" height="40" alt="Windows"><br><strong>x64</strong></a></td>
     <td align="center" width="25%"><a href="#release-status"><img src="showcase/links/linux-tux.png" height="40" alt=""><br><strong>Linux®</strong></a></td>
@@ -38,9 +38,11 @@ Imagine you’re pitching a festival of lights. Ask AI to help shape the story, 
 
 <a name="release-status"></a>
 
-**Planned for 2027. No installers are available yet.** macOS 15 or later · Apple silicon and Intel. The iPad app uses a landscape layout. Windows and Linux builds are planned for x64.
+**macOS 1.0.0 (20) is now available.** macOS 15 or later · Apple silicon and Intel. The installer is Apple notarized.
 
-Installers will be available here. In the meantime, explore [two bilingual templates](templates/) and [30 motion assets you can download individually](assets/). This page shows development builds. Features and rendering may vary by platform.
+[Download DMG](https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg) · [SHA-256 checksum](https://github.com/zhiluo20/slide-studio-releases/releases/download/v1.0.0-20/Slide-Studio-1.0.0-20.dmg.sha256) · [Release notes](https://github.com/zhiluo20/slide-studio-releases/releases/tag/v1.0.0-20). iPadOS, Windows and Linux downloads are not yet publicly available.
+
+Explore [two bilingual templates](templates/) and [30 motion assets you can download individually](assets/). Features and rendering may vary by platform.
 
 ## Web-style animation you can edit layer by layer
 
