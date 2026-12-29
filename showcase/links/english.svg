@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5964eb" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="nav-english" gradientUnits="userSpaceOnUse" x1="3" y1="4" x2="21" y2="20">
+      <stop offset="0%" stop-color="#2475ed"/>
+      <stop offset="100%" stop-color="#8657ee"/>
+    </linearGradient>
+    <style>@media (prefers-color-scheme:dark){#nav-english stop{stop-color:#388cff}#nav-english stop+stop{stop-color:#9a75ff}}</style>
+  </defs>
+  <g stroke="url(#nav-english)">
+    <circle cx="12" cy="12" r="10"/>
+    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+    <path d="M2 12h20"/>
+  </g>
+</svg>

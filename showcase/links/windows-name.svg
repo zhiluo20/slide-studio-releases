@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="40" viewBox="0 0 146 40">
+  <title>Windows</title>
+  <style>
+    text { fill: #27344d; font: 600 24px system-ui, -apple-system, sans-serif; }
+    @media (prefers-color-scheme: dark) { text { fill: #e1e8fb; } }
+  </style>
+  <text x="73" y="28" text-anchor="middle">Windows</text>
+</svg>
