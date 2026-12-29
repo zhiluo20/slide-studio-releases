@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="#下载">下载</a> · <a href="templates/">精选模板</a> · <a href="assets/">动效素材</a> ·
-  <a href="#与-powerpointkeynote-对比">功能对比</a> · <a href="https://github.com/zhiluo20/slide-studio-sdk#readme">SDK</a> · <a href="#english">English</a>
+  <a href="#与-powerpointkeynote-对比">功能对比</a> · <a href="https://github.com/zhiluo20/slide-studio-sdk#readme">SDK</a> · <a href="https://afdian.com/a/zhiluo20">赞助作者</a> · <a href="#english">English</a>
 </p>
 
 [![Slide Studio 放映片段：文字、粒子与光线依次登场](showcase/hero.webp)](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4)
@@ -139,6 +139,6 @@ SDK 读写公开的 `.sld` 交换稿和 `.sldasset` 素材。App 保存的受保
 
 **Slide Studio reimagines the presentation as an editable canvas, a live stage and a record of the conversation.** Build with motion, shape a story with AI, check the view from the audience, and revisit what people asked after the talk.
 
-[Watch the demo](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Download MP4](https://raw.githubusercontent.com/zhiluo20/slide-studio-releases/3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Editable templates](templates/README.md#english) · [Animated assets](assets/README.md#english) · [SDK 0.2.0 and optional MCP adapter](https://github.com/zhiluo20/slide-studio-sdk/releases/tag/v0.2.0)
+[Watch the demo](https://cdn.jsdelivr.net/gh/zhiluo20/slide-studio-releases@3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Download MP4](https://raw.githubusercontent.com/zhiluo20/slide-studio-releases/3931819cd4c4b0edd145643684600e53113383f1/showcase/motion.mp4) · [Editable templates](templates/README.md#english) · [Animated assets](assets/README.md#english) · [SDK 0.2.0 and optional MCP adapter](https://github.com/zhiluo20/slide-studio-sdk/releases/tag/v0.2.0) · [Sponsor the developer on Afdian](https://afdian.com/a/zhiluo20)
 
 Mac, iPad, Windows and Linux® editions are planned for 2027. All screenshots show development builds. Model providers are identified for compatibility, not endorsement. Linux is a registered trademark of Linus Torvalds.
