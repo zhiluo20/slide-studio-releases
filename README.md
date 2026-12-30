@@ -4,6 +4,8 @@
 
 <h1 align="center">Slide Studio · 意映工坊</h1>
 
+<p align="center"><a href="https://www.mecury.co.uk/slide-studio/"><strong>访问 Slide Studio 官网 ↗</strong></a></p>
+
 <p align="center"><strong>重新定义演示文稿</strong></p>
 <p align="center">像设计网页一样设计动效，像导演一样排练现场。散场以后，还能回到每一个问题。</p>
 
