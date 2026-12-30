@@ -4,6 +4,8 @@
 
 <h1 align="center">Slide Studio · 意映工坊</h1>
 
+<p align="center"><a href="https://www.mecury.co.uk/slide-studio/"><strong>Visit the Slide Studio website ↗</strong></a></p>
+
 <p align="center"><strong>Rethink what a presentation can be</strong></p>
 <p align="center">Design animations the way you’d design a website. Rehearse like a director. When the room empties, revisit every question.</p>
 
